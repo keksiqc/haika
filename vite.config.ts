@@ -15,5 +15,6 @@ export default defineConfig({
       "eslint/no-await-in-loop": "off",
     },
     ignorePatterns: ["**/dist"],
+    options: { typeAware: true, typeCheck: true },
   },
 });
