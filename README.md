@@ -55,7 +55,7 @@ The [haika reference](./packages/haika/README.md) describes the configuration, t
 
 ## Development
 
-This project uses pnpm workspaces, turbo, TypeScript, tsdown, oxlint, oxfmt, and vitest.
+This project uses pnpm workspaces, Vite+ (`vp`), TypeScript, tsdown, oxlint, oxfmt, and vitest.
 
 ```sh
 pnpm install

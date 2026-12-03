@@ -3,19 +3,18 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "turbo run build",
-    "typecheck": "turbo run typecheck",
-    "fmt": "oxfmt",
-    "lint": "oxlint",
-    "lint:fix": "oxlint --fix && oxfmt",
-    "test": "turbo run test",
+    "build": "vp run -r build",
+    "typecheck": "vp run -r typecheck",
+    "fmt": "vp fmt",
+    "lint": "vp lint",
+    "check": "vp check",
+    "lint:fix": "vp lint --fix && vp fmt",
+    "test": "vp run -r test",
     "release": "bumpp -r"
   },
   "devDependencies": {
     "bumpp": "catalog:",
-    "oxfmt": "catalog:",
-    "oxlint": "catalog:",
-    "turbo": "catalog:"
+    "vite-plus": "catalog:"
   },
   "engines": {
     "node": "^22 || >=24"

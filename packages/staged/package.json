@@ -20,9 +20,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsdown",
-    "typecheck": "tsc",
-    "test": "vitest run --passWithNoTests"
+    "build": "vp pack"
   },
   "dependencies": {
     "@haika/core": "workspace:*"
@@ -30,8 +28,7 @@
   "devDependencies": {
     "@types/node": "catalog:",
     "publint": "catalog:",
-    "tsdown": "catalog:",
     "typescript": "catalog:",
-    "vitest": "catalog:"
+    "vite-plus": "catalog:"
   }
 }
